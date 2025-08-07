@@ -1,0 +1,10 @@
+Flask
+flask-cors
+openai
+google-generativeai
+PyPDF2
+requests
+pandas
+Flask
+python-dotenv
+supabase-py

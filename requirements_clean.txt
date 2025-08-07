@@ -1,0 +1,11 @@
+# Core dependencies for LinkedIn Search System
+asyncio
+requests
+pandas
+supabase
+openai
+google-generativeai
+PyPDF2
+flask
+flask-cors
+python-dotenv
